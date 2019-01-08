@@ -7,7 +7,7 @@ Modbus is a Master/Slave communication protocol which resides in Application Lay
 * Modbus RTU
 * Modbus TCP/IP
 
-For Zero Export system, more specifically this document assumes energy meters are connected via RS-485 whereas solar devices are connected via Ethernet, namely TCP/IP. Since physical layer should follow IEEE cable guidelines, in general RS-485 cables can extend upto 1000m compared to Ethernet cable which are limited to maximum distance of 100m. Nonetheless, bear in mind that it is possible although not advised, to extend the cable length beyond the aforementioned length. Few resources resources on Modbus are listed below:
+For Zero Export system, more specifically this document assumes energy meters are connected via RS-485 whereas solar devices are connected via Ethernet, namely TCP/IP. Since physical layer should follow IEEE cable guidelines, in general RS-485 cables can extend upto 1000m compared to Ethernet cable which are limited to maximum distance of 100m. Nonetheless, bear in mind that it is possible although not advised, to extend the cable length beyond the aforementioned length. Few resources on Modbus are listed below:
 1. [Modbus Technical Resources](http://modbus.org/docs/Modbus_Application_Protocol_V1_1b3.pdf)
 2. [Correct Cabling for Modbus RS-485](http://electrical-engineering-portal.com/correct-cabling-modbus-rs485)
 
